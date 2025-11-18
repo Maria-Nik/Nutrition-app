@@ -1,0 +1,1093 @@
+{
+  "id": "12345678-1234-1234-1234-123456789012",
+  "name": "Healthy Weight Loss Plan",
+  "description": "A comprehensive 7-day nutrition plan focused on balanced meals and weight management",
+  "createdDate": "2025-01-18T10:00:00Z",
+  "startDate": "2025-01-15T00:00:00Z",
+  "endDate": "2025-01-21T23:59:59Z",
+  "meals": [
+    {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "name": "Greek Yogurt Parfait",
+      "mealType": "Breakfast",
+      "status": "Consumed",
+      "dateTime": "2025-01-15T08:00:00Z",
+      "duration": 20,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 320.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-15T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 18.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 35.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-15T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 8.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-15T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Greek Yogurt (200g)",
+        "Mixed Berries (100g)",
+        "Granola (30g)",
+        "Honey (1 tbsp)"
+      ],
+      "dietaryRestrictions": [
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Delicious and filling breakfast",
+      "imageURL": null,
+      "preparationTime": 5,
+      "difficultyLevel": 1,
+      "servings": 1,
+      "estimatedCost": 4.50,
+      "currency": "USD"
+    },
+    {
+      "id": "11111111-2222-3333-4444-555555555555",
+      "name": "Grilled Chicken Caesar Salad",
+      "mealType": "Lunch",
+      "status": "Consumed",
+      "dateTime": "2025-01-15T13:00:00Z",
+      "duration": 30,
+      "location": "Office Cafeteria",
+      "coordinates": {
+        "latitude": 37.7849,
+        "longitude": -122.4094
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 450.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-15T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Protein",
+          "value": 35.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 25.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-15T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Fat",
+          "value": 22.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-15T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Sodium",
+          "value": 850.0,
+          "unit": "mg",
+          "color": "Gray",
+          "dateRecorded": "2025-01-15T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        }
+      ],
+      "ingredients": [
+        "Grilled Chicken Breast (150g)",
+        "Romaine Lettuce (100g)",
+        "Cherry Tomatoes (50g)",
+        "Parmesan Cheese (20g)",
+        "Caesar Dressing (2 tbsp)",
+        "Croutons (15g)"
+      ],
+      "dietaryRestrictions": [],
+      "relatedURLs": [],
+      "notes": "Great protein content, watch the sodium",
+      "imageURL": null,
+      "preparationTime": 15,
+      "difficultyLevel": 2,
+      "servings": 1,
+      "estimatedCost": 12.00,
+      "currency": "USD"
+    },
+    {
+      "id": "22222222-3333-4444-5555-666666666666",
+      "name": "Apple Slices with Almond Butter",
+      "mealType": "Morning Snack",
+      "status": "Consumed",
+      "dateTime": "2025-01-15T10:30:00Z",
+      "duration": 10,
+      "location": "Office Desk",
+      "coordinates": {
+        "latitude": 37.7849,
+        "longitude": -122.4094
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 180.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-15T10:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Protein",
+          "value": 5.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T10:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 22.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-15T10:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Fat",
+          "value": 9.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-15T10:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        }
+      ],
+      "ingredients": [
+        "Apple (1 medium)",
+        "Almond Butter (1 tbsp)"
+      ],
+      "dietaryRestrictions": [
+        "Vegan",
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Perfect mid-morning snack",
+      "imageURL": null,
+      "preparationTime": 2,
+      "difficultyLevel": 1,
+      "servings": 1,
+      "estimatedCost": 2.50,
+      "currency": "USD"
+    },
+    {
+      "id": "33333333-4444-5555-6666-777777777777",
+      "name": "Baked Salmon with Quinoa and Vegetables",
+      "mealType": "Dinner",
+      "status": "Consumed",
+      "dateTime": "2025-01-15T19:00:00Z",
+      "duration": 45,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 520.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-15T19:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 42.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T19:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 45.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-15T19:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 18.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-15T19:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Omega-3",
+          "value": 2.5,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T19:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        }
+      ],
+      "ingredients": [
+        "Salmon Fillet (150g)",
+        "Quinoa (100g cooked)",
+        "Broccoli (100g)",
+        "Carrots (50g)",
+        "Lemon (1 slice)",
+        "Olive Oil (1 tsp)"
+      ],
+      "dietaryRestrictions": [
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Rich in omega-3 fatty acids",
+      "imageURL": null,
+      "preparationTime": 30,
+      "difficultyLevel": 3,
+      "servings": 1,
+      "estimatedCost": 15.00,
+      "currency": "USD"
+    },
+    {
+      "id": "44444444-5555-6666-7777-888888888888",
+      "name": "Overnight Oats with Berries",
+      "mealType": "Breakfast",
+      "status": "Planned",
+      "dateTime": "2025-01-16T07:30:00Z",
+      "duration": 15,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 280.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-16T07:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 12.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-16T07:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 48.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-16T07:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 6.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-16T07:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fiber",
+          "value": 8.0,
+          "unit": "g",
+          "color": "Purple",
+          "dateRecorded": "2025-01-16T07:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Rolled Oats (50g)",
+        "Almond Milk (200ml)",
+        "Mixed Berries (80g)",
+        "Chia Seeds (10g)",
+        "Honey (1 tsp)"
+      ],
+      "dietaryRestrictions": [
+        "Vegan",
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Prepared the night before for convenience",
+      "imageURL": null,
+      "preparationTime": 5,
+      "difficultyLevel": 1,
+      "servings": 1,
+      "estimatedCost": 3.50,
+      "currency": "USD"
+    },
+    {
+      "id": "55555555-6666-7777-8888-999999999999",
+      "name": "Turkey and Avocado Wrap",
+      "mealType": "Lunch",
+      "status": "Planned",
+      "dateTime": "2025-01-16T12:30:00Z",
+      "duration": 25,
+      "location": "Office Cafeteria",
+      "coordinates": {
+        "latitude": 37.7849,
+        "longitude": -122.4094
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 380.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-16T12:30:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Protein",
+          "value": 28.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-16T12:30:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 32.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-16T12:30:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Fat",
+          "value": 16.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-16T12:30:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        }
+      ],
+      "ingredients": [
+        "Whole Wheat Tortilla (1 large)",
+        "Turkey Slices (100g)",
+        "Avocado (50g)",
+        "Lettuce (30g)",
+        "Tomato (30g)",
+        "Hummus (1 tbsp)"
+      ],
+      "dietaryRestrictions": [],
+      "relatedURLs": [],
+      "notes": "High protein, satisfying lunch",
+      "imageURL": null,
+      "preparationTime": 10,
+      "difficultyLevel": 1,
+      "servings": 1,
+      "estimatedCost": 8.50,
+      "currency": "USD"
+    },
+    {
+      "id": "66666666-7777-8888-9999-000000000000",
+      "name": "Greek Salad with Feta",
+      "mealType": "Dinner",
+      "status": "Planned",
+      "dateTime": "2025-01-16T18:30:00Z",
+      "duration": 30,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 350.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-16T18:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 15.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-16T18:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 22.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-16T18:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 24.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-16T18:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Cucumber (100g)",
+        "Tomatoes (150g)",
+        "Red Onion (30g)",
+        "Feta Cheese (50g)",
+        "Kalamata Olives (30g)",
+        "Olive Oil (2 tbsp)",
+        "Lemon Juice (1 tbsp)"
+      ],
+      "dietaryRestrictions": [
+        "Vegetarian",
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Fresh and Mediterranean flavors",
+      "imageURL": null,
+      "preparationTime": 15,
+      "difficultyLevel": 2,
+      "servings": 1,
+      "estimatedCost": 7.00,
+      "currency": "USD"
+    },
+    {
+      "id": "77777777-8888-9999-0000-111111111111",
+      "name": "Protein Smoothie Bowl",
+      "mealType": "Breakfast",
+      "status": "Planned",
+      "dateTime": "2025-01-17T08:00:00Z",
+      "duration": 20,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 310.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-17T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Protein",
+          "value": 25.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-17T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 35.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-17T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Fat",
+          "value": 8.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-17T08:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        }
+      ],
+      "ingredients": [
+        "Protein Powder (30g)",
+        "Banana (1 medium)",
+        "Spinach (50g)",
+        "Almond Milk (200ml)",
+        "Berries (50g)",
+        "Granola (20g)"
+      ],
+      "dietaryRestrictions": [
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "High protein breakfast option",
+      "imageURL": null,
+      "preparationTime": 10,
+      "difficultyLevel": 2,
+      "servings": 1,
+      "estimatedCost": 5.00,
+      "currency": "USD"
+    },
+    {
+      "id": "88888888-9999-0000-1111-222222222222",
+      "name": "Quinoa Buddha Bowl",
+      "mealType": "Lunch",
+      "status": "Planned",
+      "dateTime": "2025-01-17T13:00:00Z",
+      "duration": 35,
+      "location": "Restaurant",
+      "coordinates": {
+        "latitude": 37.7949,
+        "longitude": -122.3994
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 420.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-17T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.80
+        },
+        {
+          "type": "Protein",
+          "value": 18.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-17T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.80
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 55.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-17T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.80
+        },
+        {
+          "type": "Fat",
+          "value": 14.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-17T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.80
+        },
+        {
+          "type": "Fiber",
+          "value": 10.0,
+          "unit": "g",
+          "color": "Purple",
+          "dateRecorded": "2025-01-17T13:00:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.80
+        }
+      ],
+      "ingredients": [
+        "Quinoa (100g cooked)",
+        "Chickpeas (80g)",
+        "Roasted Vegetables (150g)",
+        "Avocado (50g)",
+        "Tahini Dressing (2 tbsp)",
+        "Pumpkin Seeds (15g)"
+      ],
+      "dietaryRestrictions": [
+        "Vegan",
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Nutritious and filling plant-based meal",
+      "imageURL": null,
+      "preparationTime": 20,
+      "difficultyLevel": 3,
+      "servings": 1,
+      "estimatedCost": 13.50,
+      "currency": "USD"
+    },
+    {
+      "id": "99999999-0000-1111-2222-333333333333",
+      "name": "Grilled Chicken Breast with Sweet Potato",
+      "mealType": "Dinner",
+      "status": "Planned",
+      "dateTime": "2025-01-17T19:30:00Z",
+      "duration": 50,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 480.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-17T19:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 45.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-17T19:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 42.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-17T19:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 12.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-17T19:30:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Chicken Breast (150g)",
+        "Sweet Potato (200g)",
+        "Asparagus (100g)",
+        "Olive Oil (1 tsp)",
+        "Herbs and Spices"
+      ],
+      "dietaryRestrictions": [
+        "Gluten Free",
+        "Dairy Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Lean protein with complex carbs",
+      "imageURL": null,
+      "preparationTime": 35,
+      "difficultyLevel": 3,
+      "servings": 1,
+      "estimatedCost": 11.00,
+      "currency": "USD"
+    },
+    {
+      "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+      "name": "Trail Mix",
+      "mealType": "Afternoon Snack",
+      "status": "Consumed",
+      "dateTime": "2025-01-15T15:30:00Z",
+      "duration": 10,
+      "location": "Office Desk",
+      "coordinates": {
+        "latitude": 37.7849,
+        "longitude": -122.4094
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 200.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-15T15:30:00Z",
+          "notes": "",
+          "source": "Package Label",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 6.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-15T15:30:00Z",
+          "notes": "",
+          "source": "Package Label",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 18.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-15T15:30:00Z",
+          "notes": "",
+          "source": "Package Label",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 12.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-15T15:30:00Z",
+          "notes": "",
+          "source": "Package Label",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Almonds (20g)",
+        "Cashews (15g)",
+        "Dried Cranberries (15g)",
+        "Dark Chocolate Chips (10g)"
+      ],
+      "dietaryRestrictions": [
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Energy-boosting afternoon snack",
+      "imageURL": null,
+      "preparationTime": 0,
+      "difficultyLevel": 1,
+      "servings": 1,
+      "estimatedCost": 3.00,
+      "currency": "USD"
+    },
+    {
+      "id": "bbbbbbbb-cccc-dddd-eeee-ffffffffffff",
+      "name": "Vegetable Stir Fry with Tofu",
+      "mealType": "Dinner",
+      "status": "Planned",
+      "dateTime": "2025-01-18T18:00:00Z",
+      "duration": 40,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 350.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-18T18:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Protein",
+          "value": 22.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-18T18:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 38.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-18T18:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        },
+        {
+          "type": "Fat",
+          "value": 14.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-18T18:00:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.90
+        }
+      ],
+      "ingredients": [
+        "Firm Tofu (150g)",
+        "Broccoli (100g)",
+        "Bell Peppers (100g)",
+        "Carrots (80g)",
+        "Soy Sauce (2 tbsp)",
+        "Sesame Oil (1 tsp)",
+        "Ginger and Garlic"
+      ],
+      "dietaryRestrictions": [
+        "Vegan",
+        "Gluten Free"
+      ],
+      "relatedURLs": [],
+      "notes": "Plant-based protein with colorful vegetables",
+      "imageURL": null,
+      "preparationTime": 25,
+      "difficultyLevel": 3,
+      "servings": 1,
+      "estimatedCost": 9.50,
+      "currency": "USD"
+    },
+    {
+      "id": "cccccccc-dddd-eeee-ffff-111111111111",
+      "name": "Scrambled Eggs with Whole Grain Toast",
+      "mealType": "Breakfast",
+      "status": "Planned",
+      "dateTime": "2025-01-19T07:45:00Z",
+      "duration": 20,
+      "location": "Home Kitchen",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 340.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-19T07:45:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Protein",
+          "value": 20.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-19T07:45:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 32.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-19T07:45:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        },
+        {
+          "type": "Fat",
+          "value": 14.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-19T07:45:00Z",
+          "notes": "",
+          "source": "USDA Database",
+          "confidenceLevel": 0.95
+        }
+      ],
+      "ingredients": [
+        "Eggs (2 large)",
+        "Whole Grain Bread (2 slices)",
+        "Butter (1 tsp)",
+        "Spinach (30g)",
+        "Cherry Tomatoes (50g)"
+      ],
+      "dietaryRestrictions": [
+        "Vegetarian"
+      ],
+      "relatedURLs": [],
+      "notes": "Classic protein-rich breakfast",
+      "imageURL": null,
+      "preparationTime": 15,
+      "difficultyLevel": 2,
+      "servings": 1,
+      "estimatedCost": 4.00,
+      "currency": "USD"
+    },
+    {
+      "id": "dddddddd-eeee-ffff-1111-222222222222",
+      "name": "Mediterranean Wrap",
+      "mealType": "Lunch",
+      "status": "Planned",
+      "dateTime": "2025-01-19T12:45:00Z",
+      "duration": 25,
+      "location": "Cafe",
+      "coordinates": {
+        "latitude": 37.8049,
+        "longitude": -122.3894
+      },
+      "nutritionalProperties": [
+        {
+          "type": "Calories",
+          "value": 390.0,
+          "unit": "kcal",
+          "color": "Red",
+          "dateRecorded": "2025-01-19T12:45:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Protein",
+          "value": 16.0,
+          "unit": "g",
+          "color": "Blue",
+          "dateRecorded": "2025-01-19T12:45:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Carbohydrates",
+          "value": 40.0,
+          "unit": "g",
+          "color": "Green",
+          "dateRecorded": "2025-01-19T12:45:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        },
+        {
+          "type": "Fat",
+          "value": 18.0,
+          "unit": "g",
+          "color": "Yellow",
+          "dateRecorded": "2025-01-19T12:45:00Z",
+          "notes": "",
+          "source": "Restaurant Menu",
+          "confidenceLevel": 0.85
+        }
+      ],
+      "ingredients": [
+        "Whole Wheat Tortilla (1 large)",
+        "Hummus (3 tbsp)",
+        "Roasted Vegetables (120g)",
+        "Feta Cheese (30g)",
+        "Olives (20g)",
+        "Lettuce (30g)"
+      ],
+      "dietaryRestrictions": [
+        "Vegetarian"
+      ],
+      "relatedURLs": [],
+      "notes": "Flavorful Mediterranean flavors",
+      "imageURL": null,
+      "preparationTime": 10,
+      "difficultyLevel": 2,
+      "servings": 1,
+      "estimatedCost": 9.00,
+      "currency": "USD"
+    }
+  ],
+  "targetDailyCalories": 1800.0,
+  "targetDailyProtein": 120.0,
+  "targetDailyCarbohydrates": 200.0,
+  "targetDailyFat": 60.0,
+  "primaryDietaryRestrictions": [
+    "Low Carbohydrate",
+    "Low Sodium"
+  ],
+  "notes": "Focus on whole foods and portion control",
+  "isActive": true,
+  "version": "1.0",
+  "author": "Dr. Maria Nutritionist"
+}
+
